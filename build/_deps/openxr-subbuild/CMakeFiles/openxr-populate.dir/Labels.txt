@@ -1,0 +1,14 @@
+# Target labels
+ openxr-populate
+# Source files and their labels
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/CMakeFiles/openxr-populate
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/CMakeFiles/openxr-populate.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/CMakeFiles/openxr-populate-complete.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-build.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-configure.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-download.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-install.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-mkdir.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-patch.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-test.rule
+/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/openxr-populate-update.rule

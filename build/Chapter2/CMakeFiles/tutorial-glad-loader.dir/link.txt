@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtutorial-glad-loader.a "CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/gl.c.o" "CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/egl.c.o" "CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/glx.c.o"
+/usr/bin/ranlib libtutorial-glad-loader.a

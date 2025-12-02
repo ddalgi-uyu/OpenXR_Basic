@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtutorial_glwrapper.a CMakeFiles/tutorial_glwrapper.dir/__/thirdparty/glwrapper/gfxwrapper_opengl.c.o
+/usr/bin/ranlib libtutorial_glwrapper.a

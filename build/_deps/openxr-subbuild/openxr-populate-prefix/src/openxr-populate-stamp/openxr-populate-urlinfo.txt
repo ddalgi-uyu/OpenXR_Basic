@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/opt/cmake/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/download-openxr-populate.cmake;COMMAND;/opt/cmake/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/verify-openxr-populate.cmake;COMMAND;/opt/cmake/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/home/pegaai/Desktop/workspace/build/_deps/openxr-subbuild/openxr-populate-prefix/src/openxr-populate-stamp/extract-openxr-populate.cmake
+source_dir=/home/pegaai/Desktop/workspace/build/Chapter2/openxr
+work_dir=/home/pegaai/Desktop/workspace/build/Chapter2
+url(s)=https://github.com/KhronosGroup/OpenXR-SDK-Source/archive/refs/tags/release-1.1.49.tar.gz
+hash=
+      no_extract=
+
