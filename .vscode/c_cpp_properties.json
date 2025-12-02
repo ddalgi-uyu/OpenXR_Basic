@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "intelliSenseMode": "linux-gcc-x64",
+            "compilerPath": "/usr/bin/g++",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++17",
+
+            "includePath": [
+                "${workspaceFolder}/Common",
+                "${workspaceFolder}/Chapter2",
+                "${workspaceFolder}/thirdparty/glwrapper",
+                "${workspaceFolder}/thirdparty/glwrapper/glad2/include",
+                "/usr/include/openxr"
+            ]
+        }
+    ],
+    "version": 4
+}

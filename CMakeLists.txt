@@ -11,4 +11,7 @@ set(XR_RUNTIME_JSON
           "Optional location of a specific OpenXR runtime configuration file."
 )
 
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 add_subdirectory(Chapter2)
+add_subdirectory(Chapter3)
