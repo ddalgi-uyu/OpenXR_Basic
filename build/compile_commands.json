@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/cc -DXRDEPENDENCIES_USE_GLAD -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/gl.c.o -c /home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/src/gl.c",
+  "file": "/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/src/gl.c",
+  "output": "Chapter2/CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/gl.c.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/cc -DXRDEPENDENCIES_USE_GLAD -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/egl.c.o -c /home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/src/egl.c",
+  "file": "/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/src/egl.c",
+  "output": "Chapter2/CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/egl.c.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/cc -DXRDEPENDENCIES_USE_GLAD -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/glx.c.o -c /home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/src/glx.c",
+  "file": "/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/src/glx.c",
+  "output": "Chapter2/CMakeFiles/tutorial-glad-loader.dir/__/thirdparty/glwrapper/glad2/src/glx.c.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/cc -DOS_LINUX_XLIB -DXRDEPENDENCIES_USE_GLAD -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/tutorial_glwrapper.dir/__/thirdparty/glwrapper/gfxwrapper_opengl.c.o -c /home/pegaai/Desktop/workspace/thirdparty/glwrapper/gfxwrapper_opengl.c",
+  "file": "/home/pegaai/Desktop/workspace/thirdparty/glwrapper/gfxwrapper_opengl.c",
+  "output": "Chapter2/CMakeFiles/tutorial_glwrapper.dir/__/thirdparty/glwrapper/gfxwrapper_opengl.c.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/c++ -DOS_LINUX_XLIB -DXRDEPENDENCIES_USE_GLAD -DXR_TUTORIAL_USE_LINUX_XLIB -DXR_TUTORIAL_USE_OPENGL -I/home/pegaai/Desktop/workspace/Chapter2/../Common -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/OpenXRTutorialChapter2.dir/main.cpp.o -c /home/pegaai/Desktop/workspace/Chapter2/main.cpp",
+  "file": "/home/pegaai/Desktop/workspace/Chapter2/main.cpp",
+  "output": "Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/main.cpp.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/c++ -DOS_LINUX_XLIB -DXRDEPENDENCIES_USE_GLAD -DXR_TUTORIAL_USE_LINUX_XLIB -DXR_TUTORIAL_USE_OPENGL -I/home/pegaai/Desktop/workspace/Chapter2/../Common -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/GraphicsAPI.cpp.o -c /home/pegaai/Desktop/workspace/Common/GraphicsAPI.cpp",
+  "file": "/home/pegaai/Desktop/workspace/Common/GraphicsAPI.cpp",
+  "output": "Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/GraphicsAPI.cpp.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/c++ -DOS_LINUX_XLIB -DXRDEPENDENCIES_USE_GLAD -DXR_TUTORIAL_USE_LINUX_XLIB -DXR_TUTORIAL_USE_OPENGL -I/home/pegaai/Desktop/workspace/Chapter2/../Common -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/GraphicsAPI_OpenGL.cpp.o -c /home/pegaai/Desktop/workspace/Common/GraphicsAPI_OpenGL.cpp",
+  "file": "/home/pegaai/Desktop/workspace/Common/GraphicsAPI_OpenGL.cpp",
+  "output": "Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/GraphicsAPI_OpenGL.cpp.o"
+},
+{
+  "directory": "/home/pegaai/Desktop/workspace/build/Chapter2",
+  "command": "/usr/bin/c++ -DOS_LINUX_XLIB -DXRDEPENDENCIES_USE_GLAD -DXR_TUTORIAL_USE_LINUX_XLIB -DXR_TUTORIAL_USE_OPENGL -I/home/pegaai/Desktop/workspace/Chapter2/../Common -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper -I/home/pegaai/Desktop/workspace/thirdparty/glwrapper/glad2/include  -o CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/OpenXRDebugUtils.cpp.o -c /home/pegaai/Desktop/workspace/Common/OpenXRDebugUtils.cpp",
+  "file": "/home/pegaai/Desktop/workspace/Common/OpenXRDebugUtils.cpp",
+  "output": "Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/OpenXRDebugUtils.cpp.o"
+}
+]

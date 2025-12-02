@@ -1,2 +1,0 @@
-/usr/bin/ar qc libopenxr-glad-loader.a "CMakeFiles/openxr-glad-loader.dir/src/gl.c.o" "CMakeFiles/openxr-glad-loader.dir/src/egl.c.o" "CMakeFiles/openxr-glad-loader.dir/src/glx.c.o"
-/usr/bin/ranlib libopenxr-glad-loader.a

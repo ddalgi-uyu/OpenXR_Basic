@@ -143,7 +143,7 @@ Chapter2/OpenXRTutorialChapter2: Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/
 Chapter2/OpenXRTutorialChapter2: Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/GraphicsAPI_OpenGL.cpp.o
 Chapter2/OpenXRTutorialChapter2: Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/__/Common/OpenXRDebugUtils.cpp.o
 Chapter2/OpenXRTutorialChapter2: Chapter2/CMakeFiles/OpenXRTutorialChapter2.dir/build.make
-Chapter2/OpenXRTutorialChapter2: _deps/openxr-build/src/loader/libopenxr_loader.so.1.1.49
+Chapter2/OpenXRTutorialChapter2: /usr/lib/x86_64-linux-gnu/libopenxr_loader.so.1.0.20
 Chapter2/OpenXRTutorialChapter2: Chapter2/libtutorial_glwrapper.a
 Chapter2/OpenXRTutorialChapter2: Chapter2/libtutorial-glad-loader.a
 Chapter2/OpenXRTutorialChapter2: /usr/lib/x86_64-linux-gnu/libX11.so

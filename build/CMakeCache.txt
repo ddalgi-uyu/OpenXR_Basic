@@ -14,33 +14,6 @@
 # EXTERNAL cache entries
 ########################
 
-//Path to a program.
-BASH_COMMAND:FILEPATH=/usr/bin/bash
-
-//Build loader and layers with all extensions
-BUILD_ALL_EXTENSIONS:BOOL=OFF
-
-//Force re-generation of files even in the presence of pre-generated
-// copies, replacing those copies.
-BUILD_FORCE_GENERATION:BOOL=OFF
-
-//Build loader
-BUILD_LOADER:BOOL=ON
-
-//Enable exception handling in the loader. Leave this on unless
-// your standard library is built to not throw.
-BUILD_LOADER_WITH_EXCEPTION_HANDLING:BOOL=ON
-
-//Run './makeAllExts all' in the specification directory as part
-// of the build - intended for one-step checking of spec changes
-BUILD_SPECIFICATION:BOOL=OFF
-
-//Build the testing tree.
-BUILD_TESTING:BOOL=ON
-
-//Use std::[experimental::]filesystem.
-BUILD_WITH_STD_FILESYSTEM:BOOL=ON
-
 //Build with support for Wayland-related features.
 BUILD_WITH_WAYLAND_HEADERS:BOOL=ON
 
@@ -136,56 +109,8 @@ CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=
 //Value Computed by CMake.
 CMAKE_FIND_PACKAGE_REDIRECTS_DIR:STATIC=/home/pegaai/Desktop/workspace/build/CMakeFiles/pkgRedirects
 
-//User executables (bin)
-CMAKE_INSTALL_BINDIR:PATH=bin
-
-//Read-only architecture-independent data (DATAROOTDIR)
-CMAKE_INSTALL_DATADIR:PATH=
-
-//Read-only architecture-independent data root (share)
-CMAKE_INSTALL_DATAROOTDIR:PATH=share
-
-//Documentation root (DATAROOTDIR/doc/PROJECT_NAME)
-CMAKE_INSTALL_DOCDIR:PATH=
-
-//C header files (include)
-CMAKE_INSTALL_INCLUDEDIR:PATH=include
-
-//Info documentation (DATAROOTDIR/info)
-CMAKE_INSTALL_INFODIR:PATH=
-
-//Object code libraries (lib)
-CMAKE_INSTALL_LIBDIR:PATH=lib
-
-//Program executables (libexec)
-CMAKE_INSTALL_LIBEXECDIR:PATH=libexec
-
-//Locale-dependent data (DATAROOTDIR/locale)
-CMAKE_INSTALL_LOCALEDIR:PATH=
-
-//Modifiable single-machine data (var)
-CMAKE_INSTALL_LOCALSTATEDIR:PATH=var
-
-//Man documentation (DATAROOTDIR/man)
-CMAKE_INSTALL_MANDIR:PATH=
-
-//C header files for non-gcc (/usr/include)
-CMAKE_INSTALL_OLDINCLUDEDIR:PATH=/usr/include
-
 //Install path prefix, prepended onto install directories.
 CMAKE_INSTALL_PREFIX:PATH=/usr/local
-
-//Run-time variable data (LOCALSTATEDIR/run)
-CMAKE_INSTALL_RUNSTATEDIR:PATH=
-
-//System admin executables (sbin)
-CMAKE_INSTALL_SBINDIR:PATH=sbin
-
-//Modifiable architecture-independent data (com)
-CMAKE_INSTALL_SHAREDSTATEDIR:PATH=com
-
-//Read-only single-machine data (etc)
-CMAKE_INSTALL_SYSCONFDIR:PATH=etc
 
 //Path to a program.
 CMAKE_LINKER:FILEPATH=/usr/bin/ld
@@ -302,53 +227,6 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
-//Path to the coverage program that CTest uses for performing coverage
-// inspection
-COVERAGE_COMMAND:FILEPATH=/usr/bin/gcov
-
-//Extra command line flags to pass to the coverage tool
-COVERAGE_EXTRA_FLAGS:STRING=-l
-
-//How many times to retry timed-out CTest submissions.
-CTEST_SUBMIT_RETRY_COUNT:STRING=3
-
-//How long to wait between timed-out CTest submissions.
-CTEST_SUBMIT_RETRY_DELAY:STRING=5
-
-//Maximum time allowed before CTest will kill the test.
-DART_TESTING_TIMEOUT:STRING=1500
-
-//Build the loader as a .dll library
-DYNAMIC_LOADER:BOOL=ON
-
-//Search path to use when XDG_CONFIG_DIRS is unset or empty or
-// the current process is SUID/SGID. Default is freedesktop compliant.
-FALLBACK_CONFIG_DIRS:STRING=/etc/xdg
-
-//Search path to use when XDG_DATA_DIRS is unset or empty or the
-// current process is SUID/SGID. Default is freedesktop compliant.
-FALLBACK_DATA_DIRS:STRING=/usr/local/share:/usr/share
-
-//Directory under which to collect all populated content
-FETCHCONTENT_BASE_DIR:PATH=/home/pegaai/Desktop/workspace/build/_deps
-
-//Disables all attempts to download or update content and assumes
-// source dirs already exist
-FETCHCONTENT_FULLY_DISCONNECTED:BOOL=OFF
-
-//Enables QUIET option for all content population
-FETCHCONTENT_QUIET:BOOL=ON
-
-//When not empty, overrides where to find pre-populated content
-// for OpenXR
-FETCHCONTENT_SOURCE_DIR_OPENXR:PATH=
-
-//Enables UPDATE_DISCONNECTED behavior for all content population
-FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
-
-//Enables UPDATE_DISCONNECTED behavior just for population of OpenXR
-FETCHCONTENT_UPDATES_DISCONNECTED_OPENXR:BOOL=OFF
-
 //Path to a file.
 FREETYPE_INCLUDE_DIR_freetype2:PATH=/usr/include/freetype2
 
@@ -366,21 +244,6 @@ Fontconfig_INCLUDE_DIR:PATH=/usr/include
 
 //Path to a library.
 Fontconfig_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libfontconfig.so
-
-//Path to a program.
-GLSLANG_VALIDATOR:FILEPATH=GLSLANG_VALIDATOR-NOTFOUND
-
-//Path to a program.
-GLSL_COMPILER:FILEPATH=GLSL_COMPILER-NOTFOUND
-
-//Command to build the project
-MAKECOMMAND:STRING=/opt/cmake/bin/cmake --build . --config "${CTEST_CONFIGURATION_TYPE}"
-
-//Path to the memory checking command, used for memory error detection.
-MEMORYCHECK_COMMAND:FILEPATH=MEMORYCHECK_COMMAND-NOTFOUND
-
-//File that contains suppressions for the memory checker
-MEMORYCHECK_SUPPRESSIONS_FILE:FILEPATH=
 
 //Path to a file.
 OPENGL_EGL_INCLUDE_DIR:PATH=/usr/include
@@ -422,18 +285,6 @@ OPENGL_opengl_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libOpenGL.so
 OPENGL_xmesa_INCLUDE_DIR:PATH=OPENGL_xmesa_INCLUDE_DIR-NOTFOUND
 
 //Value Computed by CMake
-OPENXR_BINARY_DIR:STATIC=/home/pegaai/Desktop/workspace/build/_deps/openxr-build
-
-//OpenXR loader debug postfix.
-OPENXR_DEBUG_POSTFIX:STRING=
-
-//Value Computed by CMake
-OPENXR_IS_TOP_LEVEL:STATIC=OFF
-
-//Value Computed by CMake
-OPENXR_SOURCE_DIR:STATIC=/home/pegaai/Desktop/workspace/build/Chapter2/openxr
-
-//Value Computed by CMake
 OpenXRTutorialChapter2_BINARY_DIR:STATIC=/home/pegaai/Desktop/workspace/build/Chapter2
 
 //Value Computed by CMake
@@ -441,6 +292,9 @@ OpenXRTutorialChapter2_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
 OpenXRTutorialChapter2_SOURCE_DIR:STATIC=/home/pegaai/Desktop/workspace/Chapter2
+
+//The directory containing a CMake configuration file for OpenXR.
+OpenXR_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/openxr
 
 //Arguments to supply to pkg-config
 PKG_CONFIG_ARGN:STRING=
@@ -450,21 +304,6 @@ PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config
 
 //Presentation backend chosen at configure time
 PRESENTATION_BACKEND:STRING=xlib
-
-//Name of the computer/site where compile is being run
-SITE:STRING=ubuntu-MS-7D91
-
-//Path to a program.
-Vulkan_GLSLANG_VALIDATOR_EXECUTABLE:FILEPATH=Vulkan_GLSLANG_VALIDATOR_EXECUTABLE-NOTFOUND
-
-//Path to a program.
-Vulkan_GLSLC_EXECUTABLE:FILEPATH=Vulkan_GLSLC_EXECUTABLE-NOTFOUND
-
-//Path to a file.
-Vulkan_INCLUDE_DIR:PATH=/usr/include
-
-//Path to a library.
-Vulkan_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libvulkan.so
 
 //Path to a file.
 X11_ICE_INCLUDE_PATH:PATH=/usr/include
@@ -907,10 +746,6 @@ pkgcfg_lib_XCB_xcb:FILEPATH=/usr/lib/x86_64-linux-gnu/libxcb.so
 # INTERNAL cache entries
 ########################
 
-//Build API layers
-BUILD_API_LAYERS:INTERNAL=ON
-//Build tests
-BUILD_TESTS:INTERNAL=OFF
 //ADVANCED property for variable: CMAKE_ADDR2LINE
 CMAKE_ADDR2LINE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_AR
@@ -929,8 +764,6 @@ CMAKE_COLOR_MAKEFILE-ADVANCED:INTERNAL=1
 CMAKE_COMMAND:INTERNAL=/opt/cmake/bin/cmake
 //Path to cpack program executable.
 CMAKE_CPACK_COMMAND:INTERNAL=/opt/cmake/bin/cpack
-//ADVANCED property for variable: CMAKE_CTEST_COMMAND
-CMAKE_CTEST_COMMAND-ADVANCED:INTERNAL=1
 //Path to ctest program executable.
 CMAKE_CTEST_COMMAND:INTERNAL=/opt/cmake/bin/ctest
 //ADVANCED property for variable: CMAKE_CXX_COMPILER
@@ -1006,40 +839,8 @@ CMAKE_HAVE_SHMAT:INTERNAL=1
 //Source directory with the top level CMakeLists.txt file for this
 // project
 CMAKE_HOME_DIRECTORY:INTERNAL=/home/pegaai/Desktop/workspace
-//ADVANCED property for variable: CMAKE_INSTALL_BINDIR
-CMAKE_INSTALL_BINDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_DATADIR
-CMAKE_INSTALL_DATADIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_DATAROOTDIR
-CMAKE_INSTALL_DATAROOTDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_DOCDIR
-CMAKE_INSTALL_DOCDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_INCLUDEDIR
-CMAKE_INSTALL_INCLUDEDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_INFODIR
-CMAKE_INSTALL_INFODIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_LIBDIR
-CMAKE_INSTALL_LIBDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_LIBEXECDIR
-CMAKE_INSTALL_LIBEXECDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_LOCALEDIR
-CMAKE_INSTALL_LOCALEDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_LOCALSTATEDIR
-CMAKE_INSTALL_LOCALSTATEDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_MANDIR
-CMAKE_INSTALL_MANDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_OLDINCLUDEDIR
-CMAKE_INSTALL_OLDINCLUDEDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_RUNSTATEDIR
-CMAKE_INSTALL_RUNSTATEDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_SBINDIR
-CMAKE_INSTALL_SBINDIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_SHAREDSTATEDIR
-CMAKE_INSTALL_SHAREDSTATEDIR-ADVANCED:INTERNAL=1
 //Install .so files without execute permission.
 CMAKE_INSTALL_SO_NO_EXE:INTERNAL=1
-//ADVANCED property for variable: CMAKE_INSTALL_SYSCONFDIR
-CMAKE_INSTALL_SYSCONFDIR-ADVANCED:INTERNAL=1
 //Have library ICE
 CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER:INTERNAL=1
 //ADVANCED property for variable: CMAKE_LINKER
@@ -1061,7 +862,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=9
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=2
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -1106,26 +907,12 @@ CMAKE_TAPI-ADVANCED:INTERNAL=1
 CMAKE_UNAME:INTERNAL=/usr/bin/uname
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: COVERAGE_COMMAND
-COVERAGE_COMMAND-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: COVERAGE_EXTRA_FLAGS
-COVERAGE_EXTRA_FLAGS-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CTEST_SUBMIT_RETRY_COUNT
-CTEST_SUBMIT_RETRY_COUNT-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CTEST_SUBMIT_RETRY_DELAY
-CTEST_SUBMIT_RETRY_DELAY-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: DART_TESTING_TIMEOUT
-DART_TESTING_TIMEOUT-ADVANCED:INTERNAL=1
 //Details about finding OpenGL
 FIND_PACKAGE_MESSAGE_DETAILS_OpenGL:INTERNAL=[/usr/lib/x86_64-linux-gnu/libOpenGL.so][/usr/lib/x86_64-linux-gnu/libGLX.so][/usr/include][ ][v()]
 //Details about finding PkgConfig
 FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig:INTERNAL=[/usr/bin/pkg-config][v0.29.2()]
-//Details about finding Python3
-FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/usr/bin/python3.10][found components: Interpreter ][v3.10.12()]
 //Details about finding Threads
 FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
-//Details about finding Vulkan
-FIND_PACKAGE_MESSAGE_DETAILS_Vulkan:INTERNAL=[/usr/lib/x86_64-linux-gnu/libvulkan.so][/usr/include][ missing components: glslc glslangValidator][v1.3.204()]
 //Details about finding X11
 FIND_PACKAGE_MESSAGE_DETAILS_X11:INTERNAL=[/usr/include][/usr/lib/x86_64-linux-gnu/libX11.so][ ][v()]
 //ADVANCED property for variable: FREETYPE_INCLUDE_DIR_freetype2
@@ -1140,25 +927,6 @@ FREETYPE_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
 Fontconfig_INCLUDE_DIR-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: Fontconfig_LIBRARY
 Fontconfig_LIBRARY-ADVANCED:INTERNAL=1
-//Test HAVE_FILESYSTEM_NEEDING_LIBCXXFS
-HAVE_FILESYSTEM_NEEDING_LIBCXXFS:INTERNAL=
-//Test HAVE_FILESYSTEM_NEEDING_LIBSTDCXXFS
-HAVE_FILESYSTEM_NEEDING_LIBSTDCXXFS:INTERNAL=1
-HAVE_FILESYSTEM_NEEDS_17:INTERNAL=ON
-//Test HAVE_FILESYSTEM_WITHOUT_LIB
-HAVE_FILESYSTEM_WITHOUT_LIB:INTERNAL=
-//Have function secure_getenv
-HAVE_SECURE_GETENV:INTERNAL=1
-//Have symbol clock_gettime
-HAVE_TIMESPEC:INTERNAL=1
-//Have function __secure_getenv
-HAVE___SECURE_GETENV:INTERNAL=
-//ADVANCED property for variable: MAKECOMMAND
-MAKECOMMAND-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: MEMORYCHECK_COMMAND
-MEMORYCHECK_COMMAND-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: MEMORYCHECK_SUPPRESSIONS_FILE
-MEMORYCHECK_SUPPRESSIONS_FILE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: OPENGL_EGL_INCLUDE_DIR
 OPENGL_EGL_INCLUDE_DIR-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: OPENGL_GLES2_INCLUDE_DIR
@@ -1226,32 +994,6 @@ PKG_FONTCONFIG_fontconfig_PREFIX:INTERNAL=
 PKG_FONTCONFIG_fontconfig_VERSION:INTERNAL=
 //STRINGS property for variable: PRESENTATION_BACKEND
 PRESENTATION_BACKEND-STRINGS:INTERNAL=xlib;xcb;wayland
-//ADVANCED property for variable: SITE
-SITE-ADVANCED:INTERNAL=1
-//Test SUPPORTS_C_Wall
-SUPPORTS_C_Wall:INTERNAL=1
-//Test SUPPORTS_C_Werrorunusedargument
-SUPPORTS_C_Werrorunusedargument:INTERNAL=
-//Test SUPPORTS_C_Werrorunusedparameter
-SUPPORTS_C_Werrorunusedparameter:INTERNAL=1
-//Test SUPPORTS_C_Wpointerarith
-SUPPORTS_C_Wpointerarith:INTERNAL=1
-//Test SUPPORTS_Wall
-SUPPORTS_Wall:INTERNAL=1
-//Test SUPPORTS_Werrorunusedargument
-SUPPORTS_Werrorunusedargument:INTERNAL=
-//Test SUPPORTS_Werrorunusedparameter
-SUPPORTS_Werrorunusedparameter:INTERNAL=1
-//Test SUPPORTS_Wpointerarith
-SUPPORTS_Wpointerarith:INTERNAL=1
-//ADVANCED property for variable: Vulkan_GLSLANG_VALIDATOR_EXECUTABLE
-Vulkan_GLSLANG_VALIDATOR_EXECUTABLE-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: Vulkan_GLSLC_EXECUTABLE
-Vulkan_GLSLC_EXECUTABLE-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: Vulkan_INCLUDE_DIR
-Vulkan_INCLUDE_DIR-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: Vulkan_LIBRARY
-Vulkan_LIBRARY-ADVANCED:INTERNAL=1
 WAYLAND_CLIENT_CFLAGS:INTERNAL=-I/usr/include
 WAYLAND_CLIENT_CFLAGS_I:INTERNAL=
 WAYLAND_CLIENT_CFLAGS_OTHER:INTERNAL=
@@ -1621,19 +1363,6 @@ XCB_xcb_INCLUDEDIR:INTERNAL=
 XCB_xcb_LIBDIR:INTERNAL=
 XCB_xcb_PREFIX:INTERNAL=
 XCB_xcb_VERSION:INTERNAL=
-//CMAKE_INSTALL_PREFIX during last run
-_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
-//Compiler reason failure
-_Python3_Compiler_REASON_FAILURE:INTERNAL=
-//Development reason failure
-_Python3_Development_REASON_FAILURE:INTERNAL=
-//Path to a program.
-_Python3_EXECUTABLE:INTERNAL=/usr/bin/python3.10
-//Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;10;12;64;32;<none>;cpython-310-x86_64-linux-gnu;abi3;/usr/lib/python3.10;/usr/lib/python3.10;/usr/local/lib/python3.10/dist-packages;/usr/local/lib/python3.10/dist-packages
-_Python3_INTERPRETER_SIGNATURE:INTERNAL=61380851b1f49cd20124cec6c9ca8095
-//NumPy reason failure
-_Python3_NumPy_REASON_FAILURE:INTERNAL=
 __pkg_config_arguments_PKG_FONTCONFIG:INTERNAL=QUIET;fontconfig
 __pkg_config_checked_PKG_FONTCONFIG:INTERNAL=1
 __pkg_config_checked_WAYLAND_CLIENT:INTERNAL=1
